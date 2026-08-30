@@ -5,7 +5,7 @@ export class Penguin extends Animal {
     console.log(`${this.name}: Q-q-q-q!`);
   }
 
-  hunt(): void {
+  slide(): void {
     console.log(`${this.name} slides.`);
-  }
+}
 }
