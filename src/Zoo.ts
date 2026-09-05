@@ -9,17 +9,17 @@ export class Zoo {
         console.log(`${animal.name} added to the zoo.`);
     }
 
-removeAnimal(name: string): void {
-    const removed = this.animals.remove(
-        animal => animal.name.toLowerCase() === name.toLowerCase()
-    );
+    removeAnimal(name: string): void {
+        const removed = this.animals.remove(
+            animal => animal.name.toLowerCase() === name.toLowerCase()
+        );
 
-    if (removed) {
-        console.log(`${name} removed from the zoo.`);
-    } else {
-        console.log(`Animal ${name} was not found.`);
+        if (removed) {
+            console.log(`${name} removed from the zoo.`);
+        } else {
+            console.log(`Animal ${name} was not found.`);
+        }
     }
-}
 
     displayAnimals(): void {
         const animals = this.animals.getAll();
